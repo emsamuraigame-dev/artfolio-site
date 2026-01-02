@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* استایل‌های سفارشی */
+body {
+  font-family: 'Vazir', sans-serif;
+  direction: rtl;
+  background-color: #000;
+  color: #fff;
+}
+
+.logo {
+  color: #f00; /* قرمز برای لوگو */
+}
+
+.btn-primary {
+  @apply bg-red-800 text-white px-4 py-2 rounded-full;
+}
+
+.art-card {
+  @apply bg-pink-100 p-4 rounded-lg shadow-md;
+}
+
+/* و غیره... */
